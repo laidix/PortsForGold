@@ -1,5 +1,6 @@
 <div align="center"> <img src="https://github.com/laidix/PortsForGold/blob/main/gold_banner.png"> </div>
-#PortsForGold
+
+# PortsForGold
 Porting with ♥️. 
 Ports made for gold (Redmi Note 13 5G) by gold people.
 
