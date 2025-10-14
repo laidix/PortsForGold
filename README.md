@@ -12,7 +12,7 @@ Ports made for gold (Redmi Note 13 5G) by gold people.
 
 # Contact & Join us
 <a href="https://t.me/goldports">Telegram(Channel)</a><br>
-<a href="https://t.me/RedmiNote13_Community">Redmi Note 13 5G Community Chat</a><br>
+<a href="https://t.me/RedmiNote_13Community">Redmi Note 13 5G Community Chat</a><br>
 <a href="https://t.me/laidix">laidix(Port creator)</a><br>
 
 # Thank you for using!
