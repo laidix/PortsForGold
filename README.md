@@ -1,4 +1,4 @@
-<div align="center"> <img src="https://github.com/laidix/PortsForGold/blob/main/gold_banner.png"> </div>
+<div align="center"> <a href=""><img src="https://github.com/laidix/PortsForGold/blob/main/gold_banner.png"></a> </div>
 
 # PortsForGold
 Porting with ♥️. <br>
