@@ -4,5 +4,14 @@
 Porting with ♥️. <br>
 Ports made for gold (Redmi Note 13 5G) by gold people.
 
-<div align="center"> <a href=""><img src="https://github.com/laidix/PortsForGold/blob/main/os_3_github_banner.png"></a> </div>
-<div align="center"> <a href=""><img src="https://github.com/laidix/PortsForGold/blob/main/cos_15_github_banner.png"></a> </div>
+# Ports (Click on image to go to page)
+<div align="center"> <a href="https://github.com/laidix/HyperOS-3/tree/main"><img src="https://github.com/laidix/PortsForGold/blob/main/os_3_github_banner.png"></a> </div>
+
+# Contact & Join us
+<a href="https://t.me/goldports">Telegram(Channel)</a><br>
+<a href="https://t.me/RedmiNote13_Community">Redmi Note 13 5G Community Chat</a><br>
+<a href="https://t.me/laidix">laidix(Port creator)</a><br>
+
+# Thank you for using!
+Porting with ♥️, <br>
+Your goldenports. Enjoy your port.
